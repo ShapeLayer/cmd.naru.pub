@@ -1,0 +1,60 @@
+:root {
+  --bg: #000000;
+  --fg: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+#terminal {
+  min-height: 100%;
+  padding: 12px;
+}
+
+#output {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+#input-form {
+  display: flex;
+  align-items: baseline;
+  gap: 0;
+}
+
+#prompt {
+  white-space: pre;
+}
+
+#command-input {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  outline: none;
+  padding: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

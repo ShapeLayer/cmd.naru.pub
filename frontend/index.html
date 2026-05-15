@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cmd emulator</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="terminal" aria-label="cmd emulator">
+    <section id="output" aria-live="polite"></section>
+    <form id="input-form" autocomplete="off">
+      <label class="sr-only" for="command-input">Command</label>
+      <span id="prompt"></span>
+      <input id="command-input" name="command" type="text" spellcheck="false" autofocus>
+    </form>
+  </main>
+  <script src="./cmd_wasm.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
